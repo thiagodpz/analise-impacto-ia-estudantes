@@ -45,7 +45,6 @@ O arquivo original está disponível na pasta `dados/`.
 ```text
 analise-impacto-ia-estudantes/
 ├── dados/
-│   ├── README.md
 │   └── ai_student_impact_dataset.csv
 ├── analise_exploratoria_ia.ipynb
 └── README.md
